@@ -76,8 +76,9 @@ preferred-citation:
   year: 2026
   month: 12
   volume: 46
-  issue: Special Issue 2
-  start: e113417
+  issue: 2
+  start: 1
+  end: 46
   doi: 10.5007/2175-7968.2026.e113417
   url: https://doi.org/10.5007/2175-7968.2026.e113417
   license: CC-BY-4.0
