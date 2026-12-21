@@ -8,7 +8,7 @@ Supplementary materials for:
 > https://doi.org/10.5007/2175-7968.2026.e113417
 
 [![Article DOI](https://img.shields.io/badge/article-10.5007%2F2175--7968.2026.e113417-blue)](https://doi.org/10.5007/2175-7968.2026.e113417)
-[![Materials DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22882229.svg)](https://doi.org/10.5281/zenodo.22882229)
+[![Materials DOI](https://img.shields.io/badge/materials-10.5281%2Fzenodo.22882229-blue)](https://doi.org/10.5281/zenodo.22882229)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 
 This repository holds the corpus bibliography, the codebook guide, the two
