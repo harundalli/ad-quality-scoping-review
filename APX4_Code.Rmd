@@ -1,7 +1,7 @@
 ---
 title: "Audio description quality: Systematic scoping review"
 subtitle: "Figure code"
-author: "Dallı, H.; Jankowska, A.; Schrijver, I.; González Fernández, C. A.; Reviers, N.; Vercauteren, G."
+author: "Dallı, H.; González Fernández, C. A.; Schrijver, I.; ; Reviers, N.; Vercauteren, G.; Jankowska, A."
 date: "Compiled `r format(Sys.Date(), '%d %B %Y')`"
 output:
   html_document:
@@ -1314,7 +1314,7 @@ sig <- filter(grp, EvalGroup == EVAL_GROUPS[2])
 
 els <- tibble(
   id    = c("bps", "sig", "trim"),
-  x     = c(bps$n_studies, sig$n_studies, sig$n_studies),  # outline shares the sighted x
+  x     = c(bps$n_studies, sig$n_studies, trimmed$n_studies),  # outline sits at its own study count
   y     = c(bps$mean_n, sig$mean_n, trimmed$mean_n),
   total = c(bps$total_n, sig$total_n, trimmed$total_n),
   label = c("Blind &\npartially sighted", "Sighted",
@@ -1390,11 +1390,15 @@ if ("trim" %in% els$id) {
   tr <- filter(els, id == "trim")
   ring <- tibble(t = seq(0, 2 * pi, length.out = 241)) |>
     mutate(x = tr$x + tr$r_mm / kx * cos(t), y = tr$y + tr$r_mm / ky * sin(t))
+  dx_mm <- (tr$x - sig$n_studies) * kx
+  dy_mm <- (tr$y - sig$mean_n) * ky
+  ux <- dx_mm / sqrt(dx_mm^2 + dy_mm^2)
+  uy <- dy_mm / sqrt(dx_mm^2 + dy_mm^2)
   fig8 <- fig8 +
     geom_path(data = ring, aes(x, y), colour = tr$ink, linewidth = .45,
               linetype = "22") +
-    annotate("segment", x = tr$x, xend = tr$x,
-             y = sig$mean_n - 3 / ky, yend = tr$y + 3.5 / ky,
+    annotate("segment", x = sig$n_studies + ux * 3 / kx, xend = tr$x - ux * 3.5 / kx,
+             y = sig$mean_n + uy * 3 / ky, yend = tr$y - uy * 3.5 / ky,
              colour = "grey55", linewidth = .3,
              arrow = arrow(length = unit(1.5, "mm"), angle = 25, type = "closed"))
 }
