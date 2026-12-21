@@ -2,9 +2,9 @@
 
 Supplementary materials for:
 
-> Dallı, H., González Fernández, C. A.; Schrijver, I., Reviers, N., Vercauteren, G.,
+> Dallı, H., González Fernández, C. A., Schrijver, I., Reviers, N., Vercauteren, G.,
 > & Jankowska, A. (2026). Audio description quality: Systematic scoping
-> review. *Cadernos de Tradução, 46*(Special Issue 2), Article e113417.
+> review. *Cadernos de Tradução, 46*(2), 1–46.
 > https://doi.org/10.5007/2175-7968.2026.e113417
 
 [![Article DOI](https://img.shields.io/badge/article-10.5007%2F2175--7968.2026.e113417-blue)](https://doi.org/10.5007/2175-7968.2026.e113417)
@@ -99,9 +99,9 @@ is complete.
 
 Please cite the article:
 
-> Dallı, H., Schrijver, I., Vercauteren, G., González Fernández, C. A., Reviers, N.,
+> Dallı, H., González Fernández, C. A., Schrijver, I., Reviers, N., Vercauteren, G.,
 > & Jankowska, A. (2026). Audio description quality: Systematic scoping
-> review. *Cadernos de Tradução, 46*(Special Issue 2), Article e113417.
+> review. *Cadernos de Tradução, 46*(2), 1–46.
 > https://doi.org/10.5007/2175-7968.2026.e113417
 
 If you are citing the materials themselves (the codebook guide, the charted
