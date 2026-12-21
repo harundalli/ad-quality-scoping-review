@@ -2,13 +2,14 @@
 
 Supplementary materials for:
 
-> Dallı, H., Jankowska, A., Schrijver, I., González Fernández, C. A., Reviers, N.,
-> & Vercauteren, G. (2026). Audio description quality: Systematic scoping
-> review. *Cadernos de Tradução, 46*(1), pp. xx–xx.
+> Dallı, H., González Fernández, C. A.; Schrijver, I., Reviers, N., Vercauteren, G.,
+> & Jankowska, A. (2026). Audio description quality: Systematic scoping
+> review. *Cadernos de Tradução, 46*(Special Issue 2), Article e113417.
+> https://doi.org/10.5007/2175-7968.2026.e113417
 
-<!-- After archiving a release on Zenodo, paste the badge here:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![Article DOI](https://img.shields.io/badge/article-10.5007%2F2175--7968.2026.e113417-blue)](https://doi.org/10.5007/2175-7968.2026.e113417)
+[![Materials DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22882229.svg)](https://doi.org/10.5281/zenodo.22882229)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
 
 This repository holds the corpus bibliography, the codebook guide, the two
 charted data appendices, and the code that draws the figures reported in the
@@ -59,7 +60,7 @@ PNG, into `figures/`, together with four summary tables:
 `Figure8_audit.csv`.
 
 **Requirements.** R 4.1 or later (the code uses the native pipe). The figures
-were last built under R 4.3.3 with ggplot2 3.4.4 and readxl 1.4.3; the exact
+were last built under R 4.5.1 with ggplot2 4.0.2 and readxl 1.4.5; the exact
 package versions are printed at the end of `APX4_Code.html`.
 
 ```r
@@ -96,10 +97,33 @@ is complete.
 
 ## How to cite
 
-Please cite the article. If you are citing the materials themselves — the
-codebook, the charted dataset, or the figure code — cite the archived release
-as well; `CITATION.cff` carries the machine-readable metadata, and GitHub turns
-it into a "Cite this repository" button.
+Please cite the article:
+
+> Dallı, H., Schrijver, I., Vercauteren, G., González Fernández, C. A., Reviers, N.,
+> & Jankowska, A. (2026). Audio description quality: Systematic scoping
+> review. *Cadernos de Tradução, 46*(Special Issue 2), Article e113417.
+> https://doi.org/10.5007/2175-7968.2026.e113417
+
+If you are citing the materials themselves (the codebook guide, the charted
+dataset, or the figure code), cite the archived release as well:
+
+> Dallı, H., González Fernández, C. A., Schrijver, I., Reviers, N., Vercauteren, G.,
+> & Jankowska, A. (2026). *Supplementary materials for "Audio description
+> quality: Systematic scoping review"* [Data set]. Zenodo.
+> https://doi.org/10.5281/zenodo.22882229
+
+`CITATION.cff` carries the machine-readable metadata, and GitHub turns it into
+a "Cite this repository" button.
+
+## License and funding
+
+The materials are released under the
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+license, the same license as the article.
+
+ADEQUACY (Audio Description Expertise and Quality: Unraveling A Conceptual
+Yardstick) is supported by the Research Foundation – Flanders (FWO) through a
+PhD fellowship in Fundamental Research (Grant No. 1119225N).
 
 ## Contact
 
