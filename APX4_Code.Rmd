@@ -1,7 +1,7 @@
 ---
 title: "Audio description quality: Systematic scoping review"
 subtitle: "Figure code"
-author: "Dallı, H.; González Fernández, C. A.; Schrijver, I.; ; Reviers, N.; Vercauteren, G.; Jankowska, A."
+author: "Dallı, H.; González Fernández, C. A.; Schrijver, I.; Reviers, N.; Vercauteren, G.; Jankowska, A."
 date: "Compiled `r format(Sys.Date(), '%d %B %Y')`"
 output:
   html_document:
